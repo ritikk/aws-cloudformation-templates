@@ -59,8 +59,8 @@
                 "FunctionName": {
                     "Fn::Sub": "lambda-function-${EnvName}"
                 },
-                "Description": "LambdaFunction using python3.12.",
-                "Runtime": "python3.12",
+                "Description": "LambdaFunction using python3.14.",
+                "Runtime": "python3.14",
                 "Code": {
                     "ZipFile": "import json\n\ndef lambda_handler(event, context):\n    print(json.dumps(event))\n    return {\n        'statusCode': 200,\n        'body': json.dumps('Hello from Lambda!')\n    }\n"
                 },

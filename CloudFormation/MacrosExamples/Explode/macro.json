@@ -12,7 +12,7 @@
                 }
             },
             "Properties": {
-                "Runtime": "python3.11",
+                "Runtime": "python3.14",
                 "CodeUri": "lambda",
                 "Handler": "explode.handler"
             }

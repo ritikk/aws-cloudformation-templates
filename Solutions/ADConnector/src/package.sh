@@ -16,7 +16,7 @@ create_package() {
     # Create .package directory
     mkdir -p .package
     # Add dependencies to .package, per the requirements.txt
-    pip3 install --target .package --requirement requirements.txt
+    pip3 install --target .package --python-version 3.14 --only-binary=:all: --requirement requirements.txt
     # Add the python script to .package
     cp ./"${SCRIPT_NAME}".py .package
 }

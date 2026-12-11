@@ -205,7 +205,7 @@
                     ]
                 },
                 "Timeout": 900,
-                "Runtime": "python3.12",
+                "Runtime": "python3.14",
                 "VpcConfig": {
                     "SubnetIds": {
                         "Ref": "Subnets"

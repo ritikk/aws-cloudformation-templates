@@ -47,7 +47,7 @@
                         "Arn"
                     ]
                 },
-                "Runtime": "python3.12",
+                "Runtime": "python3.14",
                 "Timeout": 60
             }
         },
@@ -136,7 +136,7 @@
                         "Arn"
                     ]
                 },
-                "Runtime": "python3.12",
+                "Runtime": "python3.14",
                 "Timeout": 60
             }
         },
@@ -440,7 +440,7 @@
                         "Arn"
                     ]
                 },
-                "Runtime": "python3.12",
+                "Runtime": "python3.14",
                 "Timeout": 60
             }
         },
@@ -479,7 +479,7 @@
                         "Arn"
                     ]
                 },
-                "Runtime": "python3.12",
+                "Runtime": "python3.14",
                 "Timeout": 60
             }
         },

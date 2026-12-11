@@ -21,7 +21,7 @@ Resources:
               return "Hello... This is a test S3 trigger Lambda Function"
       Handler: index.lambda_handler
       Role: !GetAtt LambdaIAMRole.Arn
-      Runtime: python3.9
+      Runtime: python3.14
       Timeout: 30
 
   LambdaInvokePermission:

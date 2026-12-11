@@ -40,7 +40,7 @@ Resources:
       Code:
         ZipFile: !Rain::Embed handler.py
       Handler: index.handler
-      Runtime: python3.11
+      Runtime: python3.14
       Role: !GetAtt TransformExecutionRole.Arn
 
   # Tranform function permissions

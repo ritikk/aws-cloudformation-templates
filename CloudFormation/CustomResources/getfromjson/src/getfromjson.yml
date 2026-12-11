@@ -25,7 +25,7 @@ Resources:
       Handler: index.lambda_handler
       MemorySize: 128
       Role: !GetAtt GetFromJsonLambdaFunctionExecutionRole.Arn
-      Runtime: python3.12
+      Runtime: python3.14
       Tags:
         - Key: Name
           Value: !Ref TagName

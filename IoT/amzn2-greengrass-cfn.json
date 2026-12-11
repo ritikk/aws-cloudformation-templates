@@ -306,7 +306,7 @@
                 },
                 "Description": "Long running lambda that provides telemetry and pub/sub echo",
                 "Handler": "index.function_handler",
-                "Runtime": "python3.12",
+                "Runtime": "python3.14",
                 "Role": {
                     "Fn::GetAtt": [
                         "LambdaExecutionRole",
@@ -511,7 +511,7 @@
             "Properties": {
                 "Description": "Create thing, certificate, and policy, return cert and private key",
                 "Handler": "index.handler",
-                "Runtime": "python3.12",
+                "Runtime": "python3.14",
                 "Role": {
                     "Fn::GetAtt": [
                         "LambdaExecutionRole",
@@ -562,7 +562,7 @@
             "Properties": {
                 "Description": "Resets any deployments during stack delete and manages Greengrass service role needs",
                 "Handler": "index.handler",
-                "Runtime": "python3.12",
+                "Runtime": "python3.14",
                 "Role": {
                     "Fn::GetAtt": [
                         "LambdaExecutionRole",
@@ -610,7 +610,7 @@
             "Properties": {
                 "Description": "Queries account and region for supported AZ",
                 "Handler": "index.handler",
-                "Runtime": "python3.12",
+                "Runtime": "python3.14",
                 "Role": {
                     "Fn::GetAtt": [
                         "LambdaExecutionRole",

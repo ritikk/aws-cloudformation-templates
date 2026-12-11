@@ -109,7 +109,7 @@ Resources:
       Handler: index.lambda_handler
       FunctionName: !Ref LambdaFunctionName
       MemorySize: "128"
-      Runtime: python3.12
+      Runtime: python3.14
       Timeout: "10"
       Role: !GetAtt LambdaIamRole.Arn
 

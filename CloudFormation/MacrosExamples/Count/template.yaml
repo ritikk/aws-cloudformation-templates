@@ -22,5 +22,5 @@ Resources:
     Properties:
       CodeUri: src
       Handler: index.handler
-      Runtime: python3.11
+      Runtime: python3.14
       Timeout: 5

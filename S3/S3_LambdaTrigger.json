@@ -27,7 +27,7 @@
                         "Arn"
                     ]
                 },
-                "Runtime": "python3.9",
+                "Runtime": "python3.14",
                 "Timeout": 30
             }
         },

@@ -175,7 +175,7 @@ Resources:
           - sample
       Description: Long running lambda that provides telemetry and pub/sub echo
       Handler: index.function_handler
-      Runtime: python3.12
+      Runtime: python3.14
 
       # Role and Timeout not used when deployed to Lambda, but required for creation
       Role: !GetAtt LambdaExecutionRole.Arn
@@ -330,7 +330,7 @@ Resources:
     Properties:
       Description: Create thing, certificate, and policy, return cert and private key
       Handler: index.handler
-      Runtime: python3.12
+      Runtime: python3.14
       Role: !GetAtt LambdaExecutionRole.Arn
       Timeout: 60
       Code:
@@ -359,7 +359,7 @@ Resources:
     Properties:
       Description: Resets any deployments during stack delete and manages Greengrass service role needs
       Handler: index.handler
-      Runtime: python3.12
+      Runtime: python3.14
       Role: !GetAtt LambdaExecutionRole.Arn
       Timeout: 60
       Environment:
@@ -385,7 +385,7 @@ Resources:
     Properties:
       Description: Queries account and region for supported AZ
       Handler: index.handler
-      Runtime: python3.12
+      Runtime: python3.14
       Role: !GetAtt LambdaExecutionRole.Arn
       Timeout: 60
       Code:

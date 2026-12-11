@@ -13,7 +13,7 @@
                 }
             },
             "Properties": {
-                "Runtime": "python3.11",
+                "Runtime": "python3.14",
                 "Handler": "index.handler",
                 "MemorySize": 128,
                 "Timeout": 3,

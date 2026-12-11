@@ -1,13 +1,11 @@
 "Lambda handler for the ExecutionRoleBuilder macro"
 
 #pylint: disable=broad-exception-raised
-#pylint: disable=unused-wildcard-import
 
 import json
 import uuid
 
-#pylint: disable=wildcard-import
-from policytemplates import *
+from policytemplates import policytemplates, roletemplate
 
 # Variable for the default role path, if a role path is not provided
 defaultrolepath = "/boundedexecutionroles/"

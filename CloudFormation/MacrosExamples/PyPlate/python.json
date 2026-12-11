@@ -97,7 +97,7 @@
                     }
                 },
                 "Handler": "index.handler",
-                "Runtime": "python3.11",
+                "Runtime": "python3.14",
                 "Role": {
                     "Fn::GetAtt": [
                         "TransformExecutionRole",

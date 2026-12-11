@@ -333,7 +333,7 @@ Resources:
       FunctionName: !Ref LambdaFunctionName
       Handler: adconnector_custom_resource.lambda_handler
       Role: !GetAtt ADConnectorLambdaRole.Arn
-      Runtime: python3.8
+      Runtime: python3.14
       MemorySize: 128
       Timeout: 120
       Environment:

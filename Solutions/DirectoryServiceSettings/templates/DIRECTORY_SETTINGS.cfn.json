@@ -407,7 +407,7 @@
                         "Arn"
                     ]
                 },
-                "Runtime": "python3.12",
+                "Runtime": "python3.14",
                 "MemorySize": 128,
                 "Timeout": 120,
                 "Environment": {

@@ -38,7 +38,7 @@ Resources:
       Description: Create thing, certificate, and policy, return cert and private key
       Handler: index.handler
       Role: !GetAtt LambdaExecutionRole.Arn
-      Runtime: python3.12
+      Runtime: python3.14
       Timeout: 60
 
   FunctionDefinition:
@@ -115,7 +115,7 @@ Resources:
           - sample
       Handler: index.function_handler
       Role: !GetAtt LambdaExecutionRole.Arn
-      Runtime: python3.12
+      Runtime: python3.14
       Timeout: 60
 
   GGSampleFunctionVersion:
@@ -368,7 +368,7 @@ Resources:
           STACK_NAME: !Ref AWS::StackName
       Handler: index.handler
       Role: !GetAtt LambdaExecutionRole.Arn
-      Runtime: python3.12
+      Runtime: python3.14
       Timeout: 60
 
   InstanceAZ:
@@ -445,7 +445,7 @@ Resources:
       Description: Queries account and region for supported AZ
       Handler: index.handler
       Role: !GetAtt LambdaExecutionRole.Arn
-      Runtime: python3.12
+      Runtime: python3.14
       Timeout: 60
 
   InstanceSecurityGroup:

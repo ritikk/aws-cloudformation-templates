@@ -4,7 +4,7 @@ Resources:
   ResourceFunction:
     Type: AWS::Serverless::Function
     Properties:
-      Runtime: python3.11
+      Runtime: python3.14
       CodeUri: lambda
       Handler: resource.handler
       Policies: AmazonS3FullAccess
@@ -17,7 +17,7 @@ Resources:
           - LAMBDA_INSIDE_VPC
           - LAMBDA_FUNCTION_PUBLIC_ACCESS_PROHIBITED
     Properties:
-      Runtime: python3.11
+      Runtime: python3.14
       CodeUri: lambda
       Handler: macro.handler
       Policies: AmazonS3FullAccess

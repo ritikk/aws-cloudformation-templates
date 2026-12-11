@@ -15,4 +15,4 @@ Resources:
     Properties:
       CodeUri: .
       Handler: getfromjson.lambda_handler
-      Runtime: python3.12
+      Runtime: python3.14
